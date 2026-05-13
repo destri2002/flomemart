@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Midtrans के माध्यम से क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग, UPI और वॉलेट का उपयोग करके सुरक्षित रूप से भुगतान करें',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'जारी रखने के लिए यहां क्लिक करें',
+        'please-wait' => 'कृपया प्रतीक्षा करें जब हम आपको भुगतान गेटवे पर रीडायरेक्ट कर रहे हैं...',
+        'redirect-message' => 'यदि आप स्वचालित रूप से रीडायरेक्ट नहीं होते हैं, तो नीचे दिए गए बटन पर क्लिक करें।',
+        'redirecting' => 'Midtrans पर रीडायरेक्ट किया जा रहा है...',
+        'redirecting-to-payment' => 'Midtrans भुगतान पर रीडायरेक्ट किया जा रहा है',
+        'secure-payment' => 'सुरक्षित भुगतान गेटवे',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'कार्ट नहीं मिली। कृपया पुनः प्रयास करें।',
+        'cart-processed' => 'भुगतान पहले ही संसाधित हो चुका है।',
+        'invalid-transaction' => 'अमान्य लेनदेन। कृपया पुनः प्रयास करें।',
+        'payment-cancelled' => 'भुगतान रद्द कर दिया गया था। आप पुनः प्रयास कर सकते हैं।',
+        'payment-failed' => 'भुगतान विफल रहा। कृपया पुनः प्रयास करें।',
+        'payment-pending' => 'लंबित भुगतान',
+        'payment-success' => 'भुगतान सफलतापूर्वक पूर्ण हुआ!',
+        'provide-credentials' => 'कृपया व्यवस्थापक पैनल में Midtrans मर्चेंट की और Client Key कॉन्फ़िगर करें।',
+        'transaction-status-failed' => 'अमान्य लेनदेन। कृपया पुनः प्रयास करें।',
     ],
 ];

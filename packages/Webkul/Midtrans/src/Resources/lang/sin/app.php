@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Midtrans හරහා ණය කාඩ්පත, ඩෙබිට් කාඩ්පත, ඔන්ලයින් බැංකු කටයුතු, UPI සහ පසුම්බි භාවිතයෙන් ආරක්ෂිතව ගෙවන්න',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'ඉදිරියට යාමට මෙහි ක්ලික් කරන්න',
+        'please-wait' => 'අපි ඔබව ගෙවීම් ද්වාරය වෙත හරවා යවන අතරතුර කරුණාකර රැඳී සිටින්න...',
+        'redirect-message' => 'ඔබ ස්වයංක්‍රීයව හරවා යවනු නොලැබුවහොත්, පහත බොත්තම ක්ලික් කරන්න.',
+        'redirecting' => 'Midtrans වෙත හරවා යවමින්...',
+        'redirecting-to-payment' => 'Midtrans ගෙවීම වෙත හරවා යවමින්',
+        'secure-payment' => 'ආරක්ෂිත ගෙවීම් ද්වාරය',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'කරත්තය හමු නොවීය. කරුණාකර නැවත උත්සාහ කරන්න.',
+        'cart-processed' => 'ගෙවීම දැනටමත් ක්‍රියාත්මක කර ඇත.',
+        'invalid-transaction' => 'වලංගු නොවන ගනුදෙනුව. කරුණාකර නැවත උත්සාහ කරන්න.',
+        'payment-cancelled' => 'ගෙවීම අවලංගු කරන ලදී. ඔබට නැවත උත්සාහ කළ හැක.',
+        'payment-failed' => 'ගෙවීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.',
+        'payment-pending' => 'ඉල්ලා සිටින ගෙවීම',
+        'payment-success' => 'ගෙවීම සාර්ථකව සම්පූර්ණ විය!',
+        'provide-credentials' => 'කරුණාකර පරිපාලක පැනලයේ Midtrans වෙළඳ යතුර සහ Client Key වින්‍යාස කරන්න.',
+        'transaction-status-failed' => 'වලංගු නොවන ගනුදෙනුව. කරුණාකර නැවත උත්සාහ කරන්න.',
     ],
 ];

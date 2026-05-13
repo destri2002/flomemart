@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Midtrans এর মাধ্যমে ক্রেডিট কার্ড, ডেবিট কার্ড, নেট ব্যাংকিং, UPI এবং ওয়ালেট ব্যবহার করে নিরাপদে পেমেন্ট করুন',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'চালিয়ে যেতে এখানে ক্লিক করুন',
+        'please-wait' => 'অনুগ্রহ করে অপেক্ষা করুন যখন আমরা আপনাকে পেমেন্ট গেটওয়েতে পুনর্নির্দেশ করছি...',
+        'redirect-message' => 'যদি আপনি স্বয়ংক্রিয়ভাবে পুনর্নির্দেশিত না হন, নীচের বোতামে ক্লিক করুন।',
+        'redirecting' => 'Midtrans তে পুনর্নির্দেশ করা হচ্ছে...',
+        'redirecting-to-payment' => 'Midtrans পেমেন্টে পুনর্নির্দেশ করা হচ্ছে',
+        'secure-payment' => 'নিরাপদ পেমেন্ট গেটওয়ে',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'কার্ট পাওয়া যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।',
+        'cart-processed' => 'পেমেন্ট ইতিমধ্যে প্রক্রিয়া করা হয়েছে।',
+        'invalid-transaction' => 'অবৈধ লেনদেন। অনুগ্রহ করে আবার চেষ্টা করুন।',
+        'payment-cancelled' => 'পেমেন্ট বাতিল করা হয়েছে। আপনি আবার চেষ্টা করতে পারেন।',
+        'payment-failed' => 'পেমেন্ট ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।',
+        'payment-pending' => 'মুলতুবি পেমেন্ট',
+        'payment-success' => 'পেমেন্ট সফলভাবে সম্পন্ন হয়েছে!',
+        'provide-credentials' => 'অনুগ্রহ করে অ্যাডমিন প্যানেলে Midtrans মার্চেন্ট কী এবং Client Key কনফিগার করুন।',
+        'transaction-status-failed' => 'অবৈধ লেনদেন। অনুগ্রহ করে আবার চেষ্টা করুন।',
     ],
 ];

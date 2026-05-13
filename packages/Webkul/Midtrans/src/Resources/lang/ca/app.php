@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Paga de forma segura utilitzant targeta de crèdit, targeta de dèbit, banca en línia, UPI i carteres a través de Midtrans',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'Fes clic aquí per continuar',
+        'please-wait' => 'Si us plau, espera mentre et redirigim a la passarel·la de pagament...',
+        'redirect-message' => 'Si no ets redirigit automàticament, fes clic al botó de sota.',
+        'redirecting' => 'Redirigint a Midtrans...',
+        'redirecting-to-payment' => 'Redirigint al pagament de Midtrans',
+        'secure-payment' => 'Passarel·la de pagament segura',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'Cistell no trobat. Si us plau, torna-ho a provar.',
+        'cart-processed' => 'El pagament ja ha estat processat.',
+        'invalid-transaction' => 'Transacció no vàlida. Si us plau, torna-ho a provar.',
+        'payment-cancelled' => 'El pagament ha estat cancel·lat. Pots tornar-ho a provar.',
+        'payment-failed' => 'El pagament ha fallat. Si us plau, torna-ho a provar.',
+        'payment-pending' => 'Pagament pendent',
+        'payment-success' => 'Pagament completat amb èxit!',
+        'provide-credentials' => 'Si us plau, configura la clau de comerciant i Client Key de Midtrans al panell d\'administració.',
+        'transaction-status-failed' => 'Transacció no vàlida. Si us plau, torna-ho a provar.',
     ],
 ];

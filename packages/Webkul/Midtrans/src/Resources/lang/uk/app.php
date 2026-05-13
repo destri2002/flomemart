@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Сплачуйте безпечно за допомогою кредитної картки, дебетової картки, онлайн-банкінгу, UPI та гаманців через Midtrans',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'Натисніть тут, щоб продовжити',
+        'please-wait' => 'Будь ласка, зачекайте, поки ми перенаправляємо вас до платіжного шлюзу...',
+        'redirect-message' => 'Якщо вас не було перенаправлено автоматично, натисніть кнопку нижче.',
+        'redirecting' => 'Перенаправлення на Midtrans...',
+        'redirecting-to-payment' => 'Перенаправлення на платіж Midtrans',
+        'secure-payment' => 'Безпечний платіжний шлюз',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'Кошик не знайдено. Будь ласка, спробуйте ще раз.',
+        'cart-processed' => 'Платіж вже оброблено.',
+        'invalid-transaction' => 'Недійсна транзакція. Будь ласка, спробуйте ще раз.',
+        'payment-cancelled' => 'Платіж було скасовано. Ви можете спробувати ще раз.',
+        'payment-failed' => 'Платіж не пройшов. Будь ласка, спробуйте ще раз.',
+        'payment-pending' => 'Очікується оплата',
+        'payment-success' => 'Платіж успішно завершено!',
+        'provide-credentials' => 'Будь ласка, налаштуйте ключ продавця Midtrans та Client Key у панелі адміністратора.',
+        'transaction-status-failed' => 'Недійсна транзакція. Будь ласка, спробуйте ще раз.',
     ],
 ];

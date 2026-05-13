@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Pay securely using Credit Card, Debit Card, Net Banking, UPI & Wallets via Midtrans',
     'title' => 'Midtrans',
 
     'redirect' => [
@@ -15,13 +15,13 @@ return [
 
     'response' => [
         'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
+        'cart-processed' => 'Payment already processed.',
         'invalid-transaction' => 'Invalid transaction. Please try again.',
         'payment-cancelled' => 'Payment was cancelled. You can try again.',
         'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
+        'payment-pending' => 'Pending Payment',
         'payment-success' => 'Payment completed successfully!',
         'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'transaction-status-failed' => 'Invalid transaction. Please try again.',
     ],
 ];

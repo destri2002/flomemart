@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Bezahlen Sie sicher mit Kreditkarte, Debitkarte, Online-Banking, UPI und Wallets über Midtrans',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'Klicken Sie hier, um fortzufahren',
+        'please-wait' => 'Bitte warten Sie, während wir Sie zum Zahlungsgateway weiterleiten...',
+        'redirect-message' => 'Wenn Sie nicht automatisch weitergeleitet werden, klicken Sie auf die Schaltfläche unten.',
+        'redirecting' => 'Weiterleitung zu Midtrans...',
+        'redirecting-to-payment' => 'Weiterleitung zur Midtrans-Zahlung',
+        'secure-payment' => 'Sicheres Zahlungsgateway',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'Warenkorb nicht gefunden. Bitte versuchen Sie es erneut.',
+        'cart-processed' => 'Zahlung wurde bereits verarbeitet.',
+        'invalid-transaction' => 'Ungültige Transaktion. Bitte versuchen Sie es erneut.',
+        'payment-cancelled' => 'Zahlung wurde abgebrochen. Sie können es erneut versuchen.',
+        'payment-failed' => 'Zahlung fehlgeschlagen. Bitte versuchen Sie es erneut.',
+        'payment-pending' => 'Ausstehende Zahlung',
+        'payment-success' => 'Zahlung erfolgreich abgeschlossen!',
+        'provide-credentials' => 'Bitte konfigurieren Sie den Midtrans-Händlerschlüssel und Client Key im Admin-Panel.',
+        'transaction-status-failed' => 'Ungültige Transaktion. Bitte versuchen Sie es erneut.',
     ],
 ];

@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Bayar dengan aman menggunakan Kartu Kredit, Kartu Debit, Internet Banking, UPI & Dompet melalui Midtrans',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'Klik di sini untuk melanjutkan',
+        'please-wait' => 'Harap tunggu sementara kami mengalihkan Anda ke gateway pembayaran...',
+        'redirect-message' => 'Jika Anda tidak dialihkan secara otomatis, klik tombol di bawah ini.',
+        'redirecting' => 'Mengalihkan ke Midtrans...',
+        'redirecting-to-payment' => 'Mengalihkan ke Pembayaran Midtrans',
+        'secure-payment' => 'Gateway Pembayaran Aman',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'Keranjang tidak ditemukan. Silakan coba lagi.',
+        'cart-processed' => 'Pembayaran sudah diproses.',
+        'invalid-transaction' => 'Transaksi tidak valid. Silakan coba lagi.',
+        'payment-cancelled' => 'Pembayaran dibatalkan. Anda dapat mencoba lagi.',
+        'payment-failed' => 'Pembayaran gagal. Silakan coba lagi.',
+        'payment-pending' => 'Pembayaran Menunggu',
+        'payment-success' => 'Pembayaran berhasil diselesaikan!',
+        'provide-credentials' => 'Harap konfigurasikan Kunci Merchant dan Client Key Midtrans di panel admin.',
+        'transaction-status-failed' => 'Transaksi tidak valid. Silakan coba lagi.',
     ],
 ];

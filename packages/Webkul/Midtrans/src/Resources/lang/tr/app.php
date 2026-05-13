@@ -1,27 +1,27 @@
 <?php
 
 return [
-    'description' => 'Pay securely via Midtrans.',
+    'description' => 'Midtrans üzerinden kredi kartı, banka kartı, internet bankacılığı, UPI ve cüzdanlar kullanarak güvenli ödeme yapın',
     'title' => 'Midtrans',
 
     'redirect' => [
-        'click-if-not-redirected' => 'Click here to continue',
-        'please-wait' => 'Please wait while we redirect you to the payment gateway...',
-        'redirect-message' => 'If you are not redirected automatically, click the button below.',
-        'redirecting' => 'Redirecting to Midtrans...',
-        'redirecting-to-payment' => 'Redirecting to Midtrans Payment',
-        'secure-payment' => 'Secure Payment Gateway',
+        'click-if-not-redirected' => 'Devam etmek için buraya tıklayın',
+        'please-wait' => 'Sizi ödeme ağ geçidine yönlendirirken lütfen bekleyin...',
+        'redirect-message' => 'Otomatik olarak yönlendirilmediyseniz, aşağıdaki düğmeye tıklayın.',
+        'redirecting' => 'Midtrans\'ya yönlendiriliyor...',
+        'redirecting-to-payment' => 'Midtrans Ödeme\'ye yönlendiriliyor',
+        'secure-payment' => 'Güvenli ödeme ağ geçidi',
     ],
 
     'response' => [
-        'cart-not-found' => 'Cart not found. Please try again.',
-        'cart-processed' => 'This cart has already been processed.',
-        'invalid-transaction' => 'Invalid transaction. Please try again.',
-        'payment-cancelled' => 'Payment was cancelled. You can try again.',
-        'payment-failed' => 'Payment failed. Please try again.',
-        'payment-pending' => 'Payment is pending. Please complete the payment.',
-        'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
-        'transaction-status-failed' => 'Failed to verify Midtrans transaction status.',
+        'cart-not-found' => 'Sepet bulunamadı. Lütfen tekrar deneyin.',
+        'cart-processed' => 'Ödeme zaten işlendi.',
+        'invalid-transaction' => 'Geçersiz işlem. Lütfen tekrar deneyin.',
+        'payment-cancelled' => 'Ödeme iptal edildi. Tekrar deneyebilirsiniz.',
+        'payment-failed' => 'Ödeme başarısız oldu. Lütfen tekrar deneyin.',
+        'payment-pending' => 'Bekleyen Ödeme',
+        'payment-success' => 'Ödeme başarıyla tamamlandı!',
+        'provide-credentials' => 'Lütfen yönetici panelinde Midtrans Satıcı Anahtarını ve Client Key\'ı yapılandırın.',
+        'transaction-status-failed' => 'Geçersiz işlem. Lütfen tekrar deneyin.',
     ],
 ];
