@@ -22,6 +22,7 @@ use Webkul\Installer\Providers\InstallerServiceProvider;
 use Webkul\Inventory\Providers\InventoryServiceProvider;
 use Webkul\MagicAI\Providers\MagicAIServiceProvider;
 use Webkul\Marketing\Providers\MarketingServiceProvider;
+use Webkul\Midtrans\Providers\MidtransServiceProvider;
 use Webkul\Notification\Providers\NotificationServiceProvider;
 use Webkul\Omnibus\Providers\OmnibusServiceProvider;
 use Webkul\Payment\Providers\PaymentServiceProvider;
@@ -73,6 +74,7 @@ return [
     InventoryServiceProvider::class,
     MagicAIServiceProvider::class,
     MarketingServiceProvider::class,
+    MidtransServiceProvider::class,
     NotificationServiceProvider::class,
     PayUServiceProvider::class,
     PaymentServiceProvider::class,
