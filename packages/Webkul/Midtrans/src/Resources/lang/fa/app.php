@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'پرداخت ناموفق بود. لطفاً دوباره تلاش کنید.',
         'payment-pending' => 'پرداخت در انتظار',
         'payment-success' => 'پرداخت با موفقیت انجام شد!',
-        'provide-credentials' => 'لطفاً کلید فروشنده و Client Key Midtrans را در پنل مدیریت پیکربندی کنید.',
+        'provide-credentials' => 'لطفاً کلید API و شناسه مشتری Midtrans را در پنل مدیریت پیکربندی کنید.',
         'transaction-status-failed' => 'تراکنش نامعتبر. لطفاً دوباره تلاش کنید.',
     ],
 ];

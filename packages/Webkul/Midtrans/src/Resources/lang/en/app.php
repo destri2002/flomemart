@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Payment failed. Please try again.',
         'payment-pending' => 'Pending Payment',
         'payment-success' => 'Payment completed successfully!',
-        'provide-credentials' => 'Please configure Midtrans Server Key and Client Key in the admin panel.',
+        'provide-credentials' => 'Please configure Midtrans API Key and Client ID in the admin panel.',
         'transaction-status-failed' => 'Invalid transaction. Please try again.',
     ],
 ];

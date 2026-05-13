@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay, işletmelerin ödemeleri kabul etmesine, işlemesine ve ödemesine yardımcı olan bir finansal teknoloji platformudur.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Midtrans ödeme ağ geçidi ayarlarını yapılandırın',
+                    'midtrans-info' => 'Güvenli çevrimiçi işlemler için Midtrans ödeme geçidi ayarlarını yapılandırın',
                     'client-key' => 'Müşteri Kimliği',
                     'server-key' => 'API Anahtarı',
                     'test-client-key' => 'Test Modu Müşteri Kimliği',

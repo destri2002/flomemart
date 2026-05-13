@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Pagamento fallito. Per favore riprova.',
         'payment-pending' => 'Pagamento in Sospeso',
         'payment-success' => 'Pagamento completato con successo!',
-        'provide-credentials' => 'Si prega di configurare la chiave commerciante e Client Key di Midtrans nel pannello di amministrazione.',
+        'provide-credentials' => 'Si prega di configurare la chiave commerciante e ID Cliente di Midtrans nel pannello di amministrazione.',
         'transaction-status-failed' => 'Transazione non valida. Per favore riprova.',
     ],
 ];

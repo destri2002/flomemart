@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'ගෙවීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.',
         'payment-pending' => 'ඉල්ලා සිටින ගෙවීම',
         'payment-success' => 'ගෙවීම සාර්ථකව සම්පූර්ණ විය!',
-        'provide-credentials' => 'කරුණාකර පරිපාලක පැනලයේ Midtrans වෙළඳ යතුර සහ Client Key වින්‍යාස කරන්න.',
+        'provide-credentials' => 'කරුණාකර පරිපාලක පැනලයේ Midtrans API යතුර සහ අමතක අංකය වින්‍යාස කරන්න.',
         'transaction-status-failed' => 'වලංගු නොවන ගනුදෙනුව. කරුණාකර නැවත උත්සාහ කරන්න.',
     ],
 ];

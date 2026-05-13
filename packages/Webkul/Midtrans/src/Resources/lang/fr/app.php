@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Le paiement a échoué. Veuillez réessayer.',
         'payment-pending' => 'Paiement en attente',
         'payment-success' => 'Paiement effectué avec succès !',
-        'provide-credentials' => 'Veuillez configurer la clé marchande et le Client Key Midtrans dans le panneau d\'administration.',
+        'provide-credentials' => 'Veuillez configurer la clé marchande et le ID client Midtrans dans le panneau d\'administration.',
         'transaction-status-failed' => 'Transaction invalide. Veuillez réessayer.',
     ],
 ];

@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay - це платформа фінансових технологій, яка допомагає підприємствам приймати, обробляти та виплачувати платежі.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Налаштування параметрів платіжного шлюзу Midtrans',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'Ідентифікатор клієнта',
                     'server-key' => 'Ключ API',
                     'test-client-key' => 'Ідентифікатор клієнта тестового режиму',

@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay යනු ව්‍යාපාරයන්ට ගෙවීම් පිළිගැනීමට, සැකසීමට සහ බෙදා හැරීමට උපකාර කරන මූල්‍ය තාක්ෂණ වේදිකාවකි.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Midtrans ගෙවීම් දොරටු සැකසුම් වින්‍යාස කරන්න',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'අමතක අංකය',
                     'server-key' => 'API යතුර',
                     'test-client-key' => 'පරීක්ෂණ මාදිලියේ අමතක අංකය',

@@ -21,7 +21,7 @@ return [
         'payment-failed' => '支付失败。请重试。',
         'payment-pending' => '待处理付款',
         'payment-success' => '支付成功完成！',
-        'provide-credentials' => '请在管理面板中配置Midtrans商户密钥和Client Key。',
+        'provide-credentials' => '请在管理面板中配置MidtransAPI 密钥和客户端 ID。',
         'transaction-status-failed' => '无效交易。请重试。',
     ],
 ];

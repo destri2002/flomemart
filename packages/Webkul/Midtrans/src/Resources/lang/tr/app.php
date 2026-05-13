@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Ödeme başarısız oldu. Lütfen tekrar deneyin.',
         'payment-pending' => 'Bekleyen Ödeme',
         'payment-success' => 'Ödeme başarıyla tamamlandı!',
-        'provide-credentials' => 'Lütfen yönetici panelinde Midtrans Satıcı Anahtarını ve Client Key\'ı yapılandırın.',
+        'provide-credentials' => 'Lütfen yönetici panelinde Midtrans API Anahtarını ve Müşteri Kimliği\'ı yapılandırın.',
         'transaction-status-failed' => 'Geçersiz işlem. Lütfen tekrar deneyin.',
     ],
 ];

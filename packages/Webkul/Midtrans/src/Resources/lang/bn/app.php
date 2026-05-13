@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'পেমেন্ট ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।',
         'payment-pending' => 'মুলতুবি পেমেন্ট',
         'payment-success' => 'পেমেন্ট সফলভাবে সম্পন্ন হয়েছে!',
-        'provide-credentials' => 'অনুগ্রহ করে অ্যাডমিন প্যানেলে Midtrans মার্চেন্ট কী এবং Client Key কনফিগার করুন।',
+        'provide-credentials' => 'অনুগ্রহ করে অ্যাডমিন প্যানেলে Midtrans API কী এবং ক্লায়েন্ট আইডি কনফিগার করুন।',
         'transaction-status-failed' => 'অবৈধ লেনদেন। অনুগ্রহ করে আবার চেষ্টা করুন।',
     ],
 ];

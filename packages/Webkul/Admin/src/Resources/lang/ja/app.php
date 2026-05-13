@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpayは、企業が支払いを受け入れ、処理し、支払いを行うのを支援する金融技術プラットフォームです。',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Midtrans決済ゲートウェイの設定を構成する',
+                    'midtrans-info' => '安全なオンライン取引のためのMidtrans決済ゲートウェイ設定を構成します',
                     'client-key' => 'クライアントID',
                     'server-key' => 'APIキー',
                     'test-client-key' => 'テストモードクライアントID',

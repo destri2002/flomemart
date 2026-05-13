@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay est une plateforme de technologie financière qui aide les entreprises à accepter, traiter et décaisser des paiements.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Configurer les paramètres de la passerelle de paiement Midtrans',
+                    'midtrans-info' => 'Configurer les paramètres de la passerelle de paiement Midtrans pour des transactions en ligne sécurisées',
                     'client-key' => 'ID client',
                     'server-key' => 'Clé API',
                     'test-client-key' => 'ID client mode test',

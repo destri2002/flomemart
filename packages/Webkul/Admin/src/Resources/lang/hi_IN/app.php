@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'रेज़रपे',
                     'razorpay-info' => 'रेज़रपे एक वित्तीय प्रौद्योगिकी मंच है जो व्यवसायों को भुगतान स्वीकार करने, संसाधित करने और वितरित करने में मदद करता है।',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'पेयू भुगतान गेटवे सेटिंग्स कॉन्फ़िगर करें',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'ग्राहक आईडी',
                     'server-key' => 'API कुंजी',
                     'test-client-key' => 'टेस्ट मोड ग्राहक आईडी',

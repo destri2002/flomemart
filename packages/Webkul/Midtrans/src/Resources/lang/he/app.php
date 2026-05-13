@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'התשלום נכשל. אנא נסה שוב.',
         'payment-pending' => 'תשלום ממתין',
         'payment-success' => 'התשלום הושלם בהצלחה!',
-        'provide-credentials' => 'אנא הגדר את מפתח הסוחר ו-Client Key של Midtrans בפאנל הניהול.',
+        'provide-credentials' => 'אנא הגדר את מפתח הסוחר ו-מזהה לקוח של Midtrans בפאנל הניהול.',
         'transaction-status-failed' => 'עסקה לא חוקית. אנא נסה שוב.',
     ],
 ];

@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Pembayaran gagal. Silakan coba lagi.',
         'payment-pending' => 'Pembayaran Menunggu',
         'payment-success' => 'Pembayaran berhasil diselesaikan!',
-        'provide-credentials' => 'Harap konfigurasikan Kunci Merchant dan Client Key Midtrans di panel admin.',
+        'provide-credentials' => 'Harap konfigurasikan Kunci API dan ID Klien Midtrans di panel admin.',
         'transaction-status-failed' => 'Transaksi tidak valid. Silakan coba lagi.',
     ],
 ];

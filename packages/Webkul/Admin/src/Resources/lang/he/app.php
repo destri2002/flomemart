@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay היא פלטפורמת טכנולוגיה פיננסית שמסייעת לעסקים לקבל, לעבד ולשלם תשלומים.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'הגדר את הגדרות שער התשלום Midtrans',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'מזהה לקוח',
                     'server-key' => 'מפתח API',
                     'test-client-key' => 'מזהה לקוח במצב בדיקה',

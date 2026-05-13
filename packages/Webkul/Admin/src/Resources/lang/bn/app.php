@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'রেজরপে',
                     'razorpay-info' => 'রেজরপে হল একটি আর্থিক প্রযুক্তি প্ল্যাটফর্ম যা ব্যবসাগুলিকে পেমেন্ট গ্রহণ, প্রক্রিয়া এবং বিতরণ করতে সহায়তা করে।',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'পেইউ পেমেন্ট গেটওয়ে সেটিংস কনফিগার করুন',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'ক্লায়েন্ট আইডি',
                     'server-key' => 'API কী',
                     'test-client-key' => 'টেস্ট মোড ক্লায়েন্ট আইডি',

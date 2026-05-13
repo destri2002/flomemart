@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay adalah platform teknologi keuangan yang membantu bisnis menerima, memproses, dan mencairkan pembayaran.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Konfigurasi pengaturan gateway pembayaran Midtrans',
+                    'midtrans-info' => 'Configure Midtrans payment gateway settings for secure online transactions',
                     'client-key' => 'ID Klien',
                     'server-key' => 'Kunci API',
                     'test-client-key' => 'ID Klien Mode Test',

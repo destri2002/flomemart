@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay is een financieel technologieplatform dat bedrijven helpt betalingen te accepteren, verwerken en uitkeren.',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => 'Configureer Midtrans betaalgateway-instellingen',
+                    'midtrans-info' => 'Configureer Midtrans betaalgateway-instellingen voor veilige online transacties',
                     'client-key' => 'Client ID',
                     'server-key' => 'API Sleutel',
                     'test-client-key' => 'Test Modus Client ID',

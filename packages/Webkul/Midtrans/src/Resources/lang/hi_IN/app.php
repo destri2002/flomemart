@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'भुगतान विफल रहा। कृपया पुनः प्रयास करें।',
         'payment-pending' => 'लंबित भुगतान',
         'payment-success' => 'भुगतान सफलतापूर्वक पूर्ण हुआ!',
-        'provide-credentials' => 'कृपया व्यवस्थापक पैनल में Midtrans मर्चेंट की और Client Key कॉन्फ़िगर करें।',
+        'provide-credentials' => 'कृपया व्यवस्थापक पैनल में Midtrans मर्चेंट की और ग्राहक आईडी कॉन्फ़िगर करें।',
         'transaction-status-failed' => 'अमान्य लेनदेन। कृपया पुनः प्रयास करें।',
     ],
 ];

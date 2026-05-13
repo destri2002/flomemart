@@ -21,7 +21,7 @@ return [
         'payment-failed' => '支払いに失敗しました。もう一度お試しください。',
         'payment-pending' => '保留中の支払い',
         'payment-success' => '支払いが正常に完了しました！',
-        'provide-credentials' => '管理パネルでMidtransマーチャントキーとClient Keyを設定してください。',
+        'provide-credentials' => '管理パネルでMidtransAPIキーとクライアントIDを設定してください。',
         'transaction-status-failed' => '無効なトランザクションです。もう一度お試しください。',
     ],
 ];

@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'El pagament ha fallat. Si us plau, torna-ho a provar.',
         'payment-pending' => 'Pagament pendent',
         'payment-success' => 'Pagament completat amb èxit!',
-        'provide-credentials' => 'Si us plau, configura la clau de comerciant i Client Key de Midtrans al panell d\'administració.',
+        'provide-credentials' => 'Si us plau, configura la clau de comerciant i ID de client de Midtrans al panell d\'administració.',
         'transaction-status-failed' => 'Transacció no vàlida. Si us plau, torna-ho a provar.',
     ],
 ];

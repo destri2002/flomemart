@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'فشل الدفع. يرجى المحاولة مرة أخرى.',
         'payment-pending' => 'دفع معلق',
         'payment-success' => 'تم الدفع بنجاح!',
-        'provide-credentials' => 'يرجى تكوين مفتاح التاجر وClient Key في لوحة الإدارة.',
+        'provide-credentials' => 'يرجى تكوين مفتاح API ومعرف العميل في لوحة الإدارة.',
         'transaction-status-failed' => 'معاملة غير صالحة. يرجى المحاولة مرة أخرى.',
     ],
 ];

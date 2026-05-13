@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Płatność nie powiodła się. Spróbuj ponownie.',
         'payment-pending' => 'Oczekująca płatność',
         'payment-success' => 'Płatność zakończona pomyślnie!',
-        'provide-credentials' => 'Skonfiguruj klucz handlowca Midtrans i Client Key w panelu administracyjnym.',
+        'provide-credentials' => 'Skonfiguruj klucz handlowca Midtrans i ID klienta w panelu administracyjnym.',
         'transaction-status-failed' => 'Nieprawidłowa transakcja. Spróbuj ponownie.',
     ],
 ];

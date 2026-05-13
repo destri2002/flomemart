@@ -21,7 +21,7 @@ return [
         'payment-failed' => 'Betaling mislukt. Probeer het opnieuw.',
         'payment-pending' => 'Betaling in behandeling',
         'payment-success' => 'Betaling succesvol voltooid!',
-        'provide-credentials' => 'Configureer de Midtrans Server Key en Client Key in het beheerpaneel.',
+        'provide-credentials' => 'Configureer de Midtrans API Sleutel en Client ID in het beheerpaneel.',
         'transaction-status-failed' => 'Ongeldige transactie. Probeer het opnieuw.',
     ],
 ];

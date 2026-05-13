@@ -4906,7 +4906,7 @@ return [
                     'razorpay' => 'Razorpay',
                     'razorpay-info' => 'Razorpay 是一个金融技术平台，帮助企业接受、处理和支付款项。',
                     'midtrans' => 'Midtrans',
-                    'midtrans-info' => '配置 Midtrans 支付网关设置',
+                    'midtrans-info' => '配置Midtrans支付网关设置以进行安全的在线交易',
                     'client-key' => '客户端 ID',
                     'server-key' => 'API 密钥',
                     'test-client-key' => '测试模式客户端 ID',
